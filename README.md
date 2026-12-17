@@ -90,7 +90,7 @@ The extension adds a Quick Settings toggle tile and an optional top bar indicato
 ## 4. Installation
 
 ```bash
-git clone https://github.com/hajunlee213/gnome-adaptive-tone.git
+git clone https://github.com/hjlee213/gnome-adaptive-tone.git
 cd gnome-adaptive-tone
 chmod +x install.sh
 ./install.sh
@@ -100,7 +100,7 @@ The installer:
 1. Checks for a CCT sensor under `/sys/bus/iio/devices/`.
 2. Compiles and installs the GSettings schema and translations.
 3. Installs and starts the systemd user service (`gnome-adaptive-tone.service`).
-4. Enables the GNOME Shell Extension (`adaptivetone@hajun.github.io`).
+4. Enables the GNOME Shell Extension (`adaptivetone@hjlee213.github.io`).
 
 ---
 

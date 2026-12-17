@@ -89,7 +89,7 @@
 ## 4. 설치
 
 ```bash
-git clone https://github.com/hajunlee213/gnome-adaptive-tone.git
+git clone https://github.com/hjlee213/gnome-adaptive-tone.git
 cd gnome-adaptive-tone
 chmod +x install.sh
 ./install.sh

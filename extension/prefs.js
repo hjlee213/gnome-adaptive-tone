@@ -488,18 +488,18 @@ export default class AdaptiveTonePreferences extends ExtensionPreferences {
 
         const authorRow = new Adw.ActionRow({
             title: _('Developer & Maintainer'),
-            subtitle: 'Hajun Lee (@hajunlee213)',
+            subtitle: 'hjlee213',
         });
-        const authorBtn = Gtk.LinkButton.new_with_label('https://github.com/hajunlee213', '@hajunlee213');
+        const authorBtn = Gtk.LinkButton.new_with_label('https://github.com/hjlee213', '@hjlee213');
         authorBtn.valign = Gtk.Align.CENTER;
         authorRow.add_suffix(authorBtn);
         infoGroup.add(authorRow);
 
         const repoRow = new Adw.ActionRow({
             title: _('GitHub Repository'),
-            subtitle: 'https://github.com/hajunlee213/gnome-adaptive-tone',
+            subtitle: 'https://github.com/hjlee213/gnome-adaptive-tone',
         });
-        const repoBtn = Gtk.LinkButton.new_with_label('https://github.com/hajunlee213/gnome-adaptive-tone', _('Open'));
+        const repoBtn = Gtk.LinkButton.new_with_label('https://github.com/hjlee213/gnome-adaptive-tone', _('Open'));
         repoBtn.valign = Gtk.Align.CENTER;
         repoRow.add_suffix(repoBtn);
         infoGroup.add(repoRow);
@@ -508,7 +508,7 @@ export default class AdaptiveTonePreferences extends ExtensionPreferences {
             title: _('Report an Issue'),
             subtitle: _('Submit bugs or feature requests on GitHub'),
         });
-        const issueBtn = Gtk.LinkButton.new_with_label('https://github.com/hajunlee213/gnome-adaptive-tone/issues', _('Issues'));
+        const issueBtn = Gtk.LinkButton.new_with_label('https://github.com/hjlee213/gnome-adaptive-tone/issues', _('Issues'));
         issueBtn.valign = Gtk.Align.CENTER;
         issueRow.add_suffix(issueBtn);
         infoGroup.add(issueRow);

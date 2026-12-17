@@ -11,8 +11,8 @@ NC='\033[0m'
 info() { echo -e "${GREEN}[INFO]${NC} $*"; }
 step() { echo -e "${BLUE}[STEP]${NC} $*"; }
 
-EXTENSION_UUID="adaptivetone@hajun.github.io"
-OLD_EXTENSION_UUID="truetone@hajun.github.io"
+EXTENSION_UUID="adaptivetone@hjlee213.github.io"
+OLD_EXTENSION_UUID="truetone@hjlee213.github.io"
 
 echo "================================================================="
 echo "             GNOME Adaptive Tone Uninstaller                     "

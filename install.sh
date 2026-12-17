@@ -17,8 +17,8 @@ warn()  { echo -e "${YELLOW}[WARN]${NC} $*"; }
 error() { echo -e "${RED}[ERROR]${NC} $*"; exit 1; }
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-EXTENSION_UUID="adaptivetone@hajun.github.io"
-OLD_EXTENSION_UUID="truetone@hajun.github.io"
+EXTENSION_UUID="adaptivetone@hjlee213.github.io"
+OLD_EXTENSION_UUID="truetone@hjlee213.github.io"
 
 echo "================================================================="
 echo "  GNOME Adaptive Tone Installer v3.3.1 (Extension + Preferences)   "

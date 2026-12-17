@@ -45,7 +45,7 @@ OLD_CONFIG_DIR = os.path.expanduser("~/.config/gnome-truetone")
 STATE_FILE = os.path.join(CONFIG_DIR, "saved_state.json")
 OLD_STATE_FILE = os.path.join(OLD_CONFIG_DIR, "saved_state.json")
 EXTENSION_SCHEMA = "org.gnome.shell.extensions.adaptivetone"
-EXTENSION_UUID = "adaptivetone@hajun.github.io"
+EXTENSION_UUID = "adaptivetone@hjlee213.github.io"
 
 DEFAULT_CONFIG = {
     'enabled': True,            # Master enable/disable
